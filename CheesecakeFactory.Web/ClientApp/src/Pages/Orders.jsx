@@ -17,7 +17,7 @@ useEffect(()=>{
     };
     getOrders();
 },
-[])
+[]);
 return(
 <div className="container">
     <h1>Your Orders</h1>

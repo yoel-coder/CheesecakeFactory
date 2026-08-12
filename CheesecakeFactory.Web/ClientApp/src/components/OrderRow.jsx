@@ -17,7 +17,7 @@ const  {id, baseFlavor, toppings, price, quantity, specialRequests, custumerName
  <td>{specialRequests}</td>
  <td>{quantity}</td>
  <td>{dayjs(deliveryDate).format('MM/DD/YYYY')}</td>
- <td>{price}</td>
+ <td>${price.toFixed(2)}</td>
   </tr>
   )
 

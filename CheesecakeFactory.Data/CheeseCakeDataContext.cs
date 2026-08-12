@@ -26,4 +26,5 @@ public class CheeseCakeDataContext : DbContext
 
 
     public DbSet<Order> Orders { get; set; }
+    public DbSet<PendingWhatsAppOrder> PendingWhatsAppOrders { get; set; }
 }

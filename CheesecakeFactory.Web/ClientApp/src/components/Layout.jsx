@@ -22,6 +22,12 @@ const Layout = ({ children }) => {
                          <li className="nav-item"><Link to="/Order" className='nav-link text-light'>Order</Link></li>
                       </ul>
                         <ul className="navbar-nav flex-grow-1">
+                         <li className="nav-item"><Link to="/WhatsAppOrder" className='nav-link text-light'>Order by WhatsApp</Link></li>
+                      </ul>
+                        <ul className="navbar-nav flex-grow-1">
+                         <li className="nav-item"><Link to="/PendingWhatsAppOrders" className='nav-link text-light'>Pending WhatsApp Orders</Link></li>
+                      </ul>
+                        <ul className="navbar-nav flex-grow-1">
                          <li className="nav-item"><Link to="/Orders" className='nav-link text-light'>Orders</Link></li>
                       </ul>
                         </div>
